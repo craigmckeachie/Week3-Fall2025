@@ -4,15 +4,15 @@ import java.util.ArrayList;
 
 public class ArrayListExample {
     public static void main(String[] args) {
-        ArrayList<String> students = new ArrayList<>();
-        students.add("Catrina");
-        students.add("Nam Kiet");
-        students.add("Fatinur");
-        students.add("Mario");
-        System.out.println(students);
+        ArrayList<String> studentNames = new ArrayList<>();
+        studentNames.add("Catrina");
+        studentNames.add("Nam Kiet");
+        studentNames.add("Fatinur");
+        studentNames.add("Mario");
+        System.out.println(studentNames);
 
-        for (String student: students) {
-            System.out.println(student);
+        for (String studentName: studentNames) {
+            System.out.println(studentName);
         }
 
     }
