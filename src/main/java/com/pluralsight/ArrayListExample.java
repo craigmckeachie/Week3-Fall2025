@@ -11,6 +11,8 @@ public class ArrayListExample {
         studentNames.add("Mario");
         System.out.println(studentNames);
 
+        studentNames.remove(2);
+
         for (String studentName: studentNames) {
             System.out.println(studentName);
         }
